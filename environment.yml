@@ -1,16 +1,8 @@
-name: traffic-pred
+name: traffic-forecast
 channels:
-  - defaults
+  - conda-forge
 dependencies:
   - python=3.10
-  - pandas
-  - numpy
-  - matplotlib
-  - seaborn
-  - scikit-learn
-  - joblib
-  - xgboost
   - pip
   - pip:
-    - lightgbm
-    - python-dateutil
+    - -r requirements.txt
