@@ -5,4 +5,12 @@ dependencies:
   - python=3.10
   - pip
   - pip:
-    - -r requirements.txt
+    - pandas
+    - numpy
+    - scikit-learn
+    - lightgbm
+    - joblib
+    - matplotlib
+    - jupyter
+    - python-pptx
+    - nbformat
